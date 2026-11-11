@@ -40,7 +40,7 @@ h2:before{content:"";width:6px;height:22px;border-radius:3px;background:var(--co
 .mcard .no{color:var(--coral);font-weight:700;font-size:16px;letter-spacing:.08em}
 .mcard h3{font-size:24px;color:var(--navy);margin:2px 0 4px}
 .mcard .verse{font-size:16px;color:var(--gold);font-weight:700}
-.mcard p{margin-top:10px;font-size:19px}
+.mcard p{margin-top:10px;font-size:20px;line-height:1.75}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .tags span{background:var(--peach-l);color:#B5563D;border:1px solid var(--peach);border-radius:30px;padding:5px 14px;font-size:17px;font-weight:700}
 .motto{text-align:center;color:var(--navy);font-size:20px;line-height:1.9;padding:8px 0}
