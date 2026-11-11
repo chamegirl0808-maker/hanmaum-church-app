@@ -14,9 +14,6 @@ window.PROGRAMS = {
   "praise-leader": { title: "찬양 인도자 교육", ministry: "m1",
     photos: ["img/programs/praise-leader-1.jpg","img/programs/praise-leader-2.jpg","img/programs/praise-leader-3.jpg"],
     desc: "찬양으로 예배를 섬길 인도자를 세웁니다. 찬양의 영성과 인도하는 법을 배우고, 회중이 하나님께 마음을 열도록 돕는 섬김을 훈련합니다." },
-  "beniel": { title: "브니엘 찬양단", ministry: "m1", // 확인 필요 (주보 사역 목록에는 없음, 기존 앱 태그)
-    photos: ["img/programs/beniel-1.jpg","img/programs/beniel-2.jpg","img/programs/beniel-3.jpg"],
-    desc: "\"하나님의 얼굴을 뵈었다\"는 브니엘의 고백처럼, 하나님을 만나는 기쁨으로 예배를 여는 찬양단입니다. 찬양을 사랑하는 분은 누구나 함께하실 수 있습니다." },
   "obyeongieo": { title: "오병이어", ministry: "m2",
     photos: ["img/programs/obyeongieo-1.jpg","img/programs/obyeongieo-2.jpg","img/programs/obyeongieo-3.jpg"],
     desc: "작은 떡과 물고기를 주님께 드린 소년의 마음으로, 성도들의 정성을 모아 어려운 이웃에게 나누는 섬김 사역입니다.",
